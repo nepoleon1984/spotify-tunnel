@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "spotify-tunnel",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "94438087-c3d5-4c41-99c1-ee207c33982e",
+			"database_name": "spotify-tunnel-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
